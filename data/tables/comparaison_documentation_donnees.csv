@@ -1,0 +1,21 @@
+﻿Dataset,Variable documentée,Variable réellement présente,Compatible,Exploitable,Observation
+DEFT-TG (formations techniques),Localisation des établissements,"region_nom_bdd, prefecture_nom_bdd, commune_nom_bdd, canton_nom_bdd, nom_localite, geometry",Oui,Oui,6/6 niveaux/champs de localisation présents (région → localité + point GPS)
+DEFT-TG,"Types de formations (mécanique, électricité, informatique, bâtiment…)",etablissement_categorie (niveau CAP/BTS/Licence/autre),Partiel,Partiel,"Le champ « etablissement_domaines » est documenté (ABSENT dans les données) : on dispose d'un niveau de formation, pas d'un domaine métier"
+DEFT-TG,"Nombre d'étudiants formés (eleve_nbr, fille_nbr, garcon_nbr)",AUCUNE,Non,Non,Documenté mais absent : aucun effectif par établissement → pas d'analyse effectifs/territoire
+DEFT-TG,Enseignants / personnel (enseignants_total…),AUCUNE,Non,Non,"Documenté dans le dictionnaire, absent des données"
+DEFT-TG,"Durée, diplôme, prix des formations",AUCUNE,Non,Non,Aucune information sur les diplômes délivrés ni sur la durée
+DEFT-TG,Qualité des infrastructures / équipements,"toilette_type, terrain_sport, terrain, activite_statut (seulement)",Partiel,Partiel,"Eau, électricité, internet, ordinateurs, salle informatique : documentés mais absents (eau_acces, elec_acces, internet, ordinateur_portable_nbr, salle_info)"
+DEFT-TG,Statut d'activité / création,"activite_statut, etab_creation_date",Oui,Oui,Création : valeur 'Nsp' pour 31 établissements ; aucune date de collecte
+DEFT-TG (dictionnaire),216 champs documentés,15 champs présents,—,—,Couverture du dictionnaire : 6.9 % — les données publiées sont un extrait très réduit
+DICES-TG (indicateurs clés ES),Effectifs / répartition des étudiants,"evolution des effectifs, pour 100000",Oui,Oui (séries lacunaires),Effectifs : 2014–2017 et 2019 ; étudiants/100 000 hab. : 2014–2019
+DICES-TG,Nombre d'établissements,—,Non (dans ce dataset),Via REP,"Fourni par un autre dataset (répartition par type/statut/ville, 2018)"
+DICES-TG,Qualité des infrastructures,—,Non,Non,Aucun indicateur d'infrastructure dans les indicateurs clés
+DICES-TG,Ressources humaines (ratio étudiants/enseignants),ratio etudiant,Oui,Oui (3 points),"2016, 2017, 2019 — universités publiques uniquement"
+DICES-TG,"Féminisation, filières scientifiques (objectifs de la problématique)","proportion de femmes, rapport de feminite, filieres scientifiques",Oui,Oui,Deux séries « femmes » recoupées (2015–2017 identiques) ; % de filles en STEM : 2018–2019 seulement
+DREESTSL-TG,"Répartition par type, statut, localisation","villes, type, statut, Value (2018)",Oui,Oui avec réserve,"Lignes « Total » non réconciliables avec les parties (anomalie critique, §08)"
+DISES-TG,Taux brut d'inscription ES (%),SE.TER.ENRR.xml (XML),Oui (XML),Oui,CSV documenté absent du ZIP ; XML : 2010–2020 annuel (+ points antérieurs)
+DCDES-TG,Chômage des diplômés ES (% pop. active diplômée),chomage…csv + CHOMAGE….xml,Oui,Limité (7 observations),"National uniquement : 2006, 2010, 2011, 2015, 2017, 2019, 2022"
+DBESBNVE-TG,Budget ES et national votés/exécutés,"budget de l'enseignement superieur execute, budget de l'enseignement superieur vote, budget du secteur de l'education execute, budget du sec…",Oui,Oui,2013–2018 ; PIB seulement 2013 et 2016 ; subvention aux privés = 0 sur toute la période
+DDPEES-TG,Dépenses publiques par étudiant (% PIB/hab.),depenses-publiques…csv + XML,Oui,Oui,"10 observations : 2007, 2010–2017 ; 2018+ manquantes"
+Problématique,Chômage territorial des diplômés,—,Non,Non,Aucune variable régionale de chômage → pas d'indice territorial d'insertion (INTERDIT de répartir une donnée nationale)
+Problématique,"Insertion par filière, offres d'emploi, salaires, durée d'accès à l'emploi",—,Non,Non,Non disponible dans les données fournies

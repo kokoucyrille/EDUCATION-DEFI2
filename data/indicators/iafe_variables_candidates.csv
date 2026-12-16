@@ -1,0 +1,18 @@
+﻿Indicateur,Libellé,Dimension,Sens,Années,N,2015,2017,2019,Décision,Justification de l'orientation
+ger,Taux brut d'inscription dans le supérieur (%),Dynamique de formation,↑ favorable,"2006–2007, 2010–2020",13,✓,✓,✓,Retenu,"Plus l'accès est large, plus le potentiel de qualification de la main-d'œuvre est élevé (orientation normative)."
+stem_pct,Part des étudiants en filières scientifiques et technologiques (%),Dynamique de formation,↑ favorable,2015–2019,5,✓,✓,✓,Retenu,Proxy de l'orientation vers des qualifications scientifiques/techniques — HYPOTHÈSE normative : aucune donnée de demande du marché du travail n'est disponible.
+ratio_etud_ens,Ratio étudiants/enseignants (universités publiques),Capacité,↓ favorable,"2016–2017, 2019",3,✗,✓,✓,Retenu,Un ratio plus faible traduit un meilleur encadrement potentiel ; ne mesure pas à lui seul la qualité pédagogique.
+bud_sup_pib_pct,Budget de l'ES (% du PIB),Financement,↑ favorable,2015–2019,5,✓,✓,✓,Retenu,Effort budgétaire relatif ; un effort plus élevé offre plus de moyens (orientation normative).
+dep_pibhab,Dépense publique par étudiant (% PIB par habitant),Financement,↑ favorable,"2007, 2010–2017",9,✓,✓,✗,Retenu,Moyens par tête : plus élevé = meilleur potentiel d'encadrement et d'équipement.
+taux_exec_sup,Taux d'exécution du budget ES (%),Financement,↑ favorable,2013–2018,6,✓,✓,✗,Retenu,Un budget voté mais non exécuté ne produit pas de moyens effectifs.
+chom,Chômage des diplômés du supérieur (%),Insertion,↓ favorable,"2006, 2010–2011, 2015, 2017, 2019, 2022",7,✓,✓,✓,Retenu,Chômage élevé → score faible (indicateur négatif : score_inverse = 1 − score).
+effectifs,effectifs,—,—,"2014–2017, 2019",5,✓,✓,✓,Écarté,Redondant avec le taux brut d'inscription et les étudiants/100 000 hab. (tendance commune) ; non rapporté à la population
+etud_100k,etud_100k,—,—,2014–2019,6,✓,✓,✓,Écarté,"Redondant avec le TBS (|ρ| élevé, §F) ; le TBS couvre 2006–2020"
+etud_pub_100k,etud_pub_100k,—,—,2014–2019,6,✓,✓,✓,Écarté,Redondant avec etud_100k
+femmes_pct,femmes_pct,—,—,2014–2019,6,✓,✓,✓,Écarté,"Indicateur d'équité, hors dimension d'adéquation ; pas d'orientation normative sans hypothèse supplémentaire"
+filles_stem_pct,filles_stem_pct,—,—,2018–2019,2,✗,✗,✓,Écarté,2 observations seulement
+dep_etud_fcfa,dep_etud_fcfa,—,—,"2015–2016, 2019",3,✓,✗,✓,Écarté,3 observations ; FCFA courants non comparables
+part_budget_ens_pct,part_budget_ens_pct,—,—,2016–2019,4,✗,✓,✓,Écarté,Base du pourcentage indéterminée (anomalie AN-08)
+tx_insc_bac,tx_insc_bac,—,—,"2016–2017, 2019",3,✗,✓,✓,Écarté,3 observations ; unité absente
+bud_sup_vote,bud_sup_vote,—,—,2013–2018,6,✓,✓,✗,Écarté,Montant nominal non comparable (remplacé par ratios)
+bud_sup_exec,bud_sup_exec,—,—,2013–2018,6,✓,✓,✗,Écarté,Montant nominal non comparable (remplacé par ratios)

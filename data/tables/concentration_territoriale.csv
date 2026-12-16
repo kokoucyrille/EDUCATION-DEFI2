@@ -1,0 +1,6 @@
+﻿niveau,territoires_avec_établissement,total,HHI,HHI_équirépartition,top1_%,top3_%,top5_%,Gini,territoires_pour_80%,part_des_territoires_pour_80%
+Région,5,254,4113,2000,60.2,89.0,100.0,0.483,3,60.0
+Préfecture,32,254,2030,312,37.8,67.3,79.1,0.733,6,18.8
+Commune,52,254,525,192,11.8,29.5,40.9,0.575,19,36.5
+Canton,60,254,508,167,11.8,29.5,40.2,0.586,22,36.7
+Localité (242/254 renseignées),195,242,68,51,2.5,6.2,9.5,0.175,147,75.4

@@ -1,0 +1,8 @@
+﻿Dataset,Lignes,Colonnes,Période,Niveau,Granularité,Manquants,Doublons,Usage,Score qualité
+FT — Formations techniques (CSV 2026),256,16,non datée,Établissement (point),Localité / canton / commune / préfecture / région,222,2,Offre technique territoriale,87.5
+ES_IND — Indicateurs clés ES,51,4,2014–2019,National,Annuelle (séries lacunaires),6,0,"Effectifs, femmes, STEM, ratio, dépense",86.4
+BUD — Budget ES & national,44,5,2013–2018,National,Annuelle,0,0,Financement,94.4
+REP — Établissements ES (type/statut/ville),54,7,2018,Ville,Ponctuelle,0,0,Offre supérieure territoriale,88.9
+CHOM — Chômage des diplômés (CSV),64,8,2006–2022 (obs.),National,"Annuelle, 6 observations",58,0,Insertion,77.8
+DEP — Dépense publique/étudiant (CSV),64,8,1998–2017 (obs.),National,"Annuelle, 10 observations",54,0,Financement par étudiant,72.2
+ENR — Taux brut d'inscription ES (XML),50,8,1976–2020 (obs.),National,Annuelle,17,0,Accès à l'ES,83.3

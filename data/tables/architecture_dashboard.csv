@@ -1,0 +1,8 @@
+﻿Page,Data marts,Contenu
+Accueil / Synthèse,dm_kpi_dashboard,"KPI executive (≤ 12), message d'alerte, avertissement IAFE"
+Offre de formation,dm_formation_territoriale ; dm_formation_etablissements,"Carte, région/préfecture, Pareto, attributs"
+Enseignement supérieur,dm_enseignement_superieur ; dm_etablissements_es,"Effectifs, femmes, STEM, ratio, type/statut/ville"
+Dynamique des inscriptions,dm_inscriptions,"TBS, effectifs, CAGR, base 100"
+Financement,dm_financement,"Voté/exécuté, taux d'exécution, dépense par étudiant"
+Insertion professionnelle,dm_insertion,"Chômage des diplômés (observations, pas d'interpolation)"
+Adéquation formation–emploi,dm_iafe ; score territorial,"IAFE, scénarios, contributions, score territorial (distinct)"

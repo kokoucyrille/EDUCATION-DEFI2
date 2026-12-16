@@ -1,0 +1,13 @@
+﻿Croisement,Titre,N,Années,Pearson r,p (Pearson),Spearman ρ,p (Spearman),IC95 % de r,Statut
+C1a,Effectifs étudiants ↔ chômage des diplômés,3,"2015, 2017, 2019",0.8119724833036,,0.5,,n.c.,INDICATIF (N=3–4)
+C1b,Accès à l'ES (taux brut d'inscription) ↔ chômage des diplômés,6,"2006, 2010–2011, 2015, 2017, 2019",0.007138710016494563,0.9892921168738037,0.08571428571428573,0.8717434402332361,[-0.81 ; 0.81],LIMITÉ (N=5–7)
+C2a,Budget ES exécuté ↔ effectifs étudiants,4,2014–2017,0.7166746596914905,0.2833253403085094,0.39999999999999997,0.6,[-0.79 ; 0.99],INDICATIF (N=3–4)
+C2b,Budget ES exécuté ↔ étudiants pour 100 000 habitants,5,2014–2018,0.8949318019810892,0.04023232031072297,0.7,0.1881204043741873,[0.06 ; 0.99],LIMITÉ (N=5–7)
+C3a,Budget ES exécuté ↔ dépense publique par étudiant (% PIB/hab.),5,2013–2017,-0.49880224028842984,0.39232346477359026,-0.39999999999999997,0.5046315754686912,[-0.96 ; 0.68],LIMITÉ (N=5–7)
+C3b,Budget ES exécuté ↔ dépense par étudiant en FCFA,2,2015–2016,,,,,n.c.,NON ANALYSABLE (N<3)
+C4a,Féminisation ↔ part des filières STEM,5,2015–2019,0.9630715950728379,0.008471382460786516,0.9999999999999999,1.4042654220543602e-24,[0.54 ; 1.00],LIMITÉ (N=5–7)
+C4b,Féminisation ↔ filles en STEM,2,2018–2019,,,,,n.c.,NON ANALYSABLE (N<3)
+C7,Dépense par étudiant ↔ dynamique des effectifs (croissance du TBS),8,"2007, 2011–2017",0.03459163802219279,0.9351923997744077,-0.07142857142857144,0.8665262706759088,[-0.69 ; 0.72],ACCEPTABLE (N≥8)
+C8a,Budget ES exécuté ↔ chômage des diplômés,2,"2015, 2017",,,,,n.c.,NON ANALYSABLE (N<3)
+C8b,Budget ES (% PIB) ↔ chômage des diplômés,3,"2015, 2017, 2019",0.42168418087293386,,0.5,,n.c.,INDICATIF (N=3–4)
+C8c,Dépense par étudiant (% PIB/hab.) ↔ chômage des diplômés,4,"2010–2011, 2015, 2017",-0.10299032417750639,0.8970096758224937,0.39999999999999997,0.6,[-0.97 ; 0.95],INDICATIF (N=3–4)

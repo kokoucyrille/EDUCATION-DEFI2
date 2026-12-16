@@ -1,0 +1,11 @@
+﻿Série,N,Période,τ de Kendall (tendance),p,Lecture
+Effectifs (étudiants),5,"2014–2017, 2019",0.9999999999999999,0.016666666666666666,"tendance monotone détectée (p<0,05)"
+Étudiants /100 000 hab.,6,2014–2019,0.9999999999999999,0.002777777777777778,"tendance monotone détectée (p<0,05)"
+TBS (%),13,"2006–2007, 2010–2020",0.9230769230769229,1.4164076664076665e-07,"tendance monotone détectée (p<0,05)"
+Part des femmes (%),6,2014–2019,0.9999999999999999,0.002777777777777778,"tendance monotone détectée (p<0,05)"
+Part STEM (%),5,2015–2019,0.9999999999999999,0.016666666666666666,"tendance monotone détectée (p<0,05)"
+Budget ES voté (M FCFA),6,2013–2018,0.7333333333333333,0.05555555555555555,pas de tendance démontrée
+Budget ES exécuté (M FCFA),6,2013–2018,0.7333333333333333,0.05555555555555555,pas de tendance démontrée
+Taux d'exécution ES (%),6,2013–2018,0.06666666666666665,1.0,pas de tendance démontrée
+Dépense/étudiant (% PIB/hab.),9,"2007, 2010–2017",-0.16666666666666666,0.612202380952381,pas de tendance démontrée
+Chômage des diplômés (%),7,"2006, 2010–2011, 2015, 2017, 2019, 2022",-0.14285714285714288,0.7726190476190476,pas de tendance démontrée

@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8
+reportlab>=4.0
+pillow>=10
+pypdf>=4
+# Optionnel : test de comparaison des points de la carte au GeoJSON brut (variable RAW_ZIP)
+geopandas>=1.0

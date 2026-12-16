@@ -1,0 +1,25 @@
+﻿Modèle,Scénario,Méthode,Poids,Année,Score,Rang,Variation vs A (pts),P5,P95,P(rang 1)
+IAFE-socle,A — poids égaux,Min-Max,Dyna.33 % | Fina.33 % | Inse.33 %,2015,40.25531787100917,2,0.0,,,
+IAFE-socle,A — poids égaux,Min-Max,Dyna.33 % | Fina.33 % | Inse.33 %,2017,33.08532143187727,3,0.0,,,
+IAFE-socle,A — poids égaux,Min-Max,Dyna.33 % | Fina.33 % | Inse.33 %,2019,44.40656732819677,1,0.0,,,
+IAFE-socle,B — poids experts,Min-Max,Dyna.30 % | Fina.30 % | Inse.40 %,2015,44.9255716812896,1,4.670253810280428,,,
+IAFE-socle,B — poids experts,Min-Max,Dyna.30 % | Fina.30 % | Inse.40 %,2017,33.09000532796942,3,0.004683896092153361,,,
+IAFE-socle,B — poids experts,Min-Max,Dyna.30 % | Fina.30 % | Inse.40 %,2019,44.16599242843765,2,-0.2405748997591246,,,
+IAFE-socle,C1 — poids égaux,Z-score logistique,Dyna.33 % | Fina.33 % | Inse.33 %,2015,47.74956717307502,2,7.494249302065853,,,
+IAFE-socle,C1 — poids égaux,Z-score logistique,Dyna.33 % | Fina.33 % | Inse.33 %,2017,42.464939375779096,3,9.379617943901827,,,
+IAFE-socle,C1 — poids égaux,Z-score logistique,Dyna.33 % | Fina.33 % | Inse.33 %,2019,48.42600543854875,1,4.019438110351977,,,
+IAFE-socle,C2 — sensibilité (moy. 5 000 tirages),Min-Max ; Dirichlet(1),aléatoires,2015,40.274586754735935,2,0.019268883726766717,14.57463494044903,72.21738890186465,0.403
+IAFE-socle,C2 — sensibilité (moy. 5 000 tirages),Min-Max ; Dirichlet(1),aléatoires,2017,33.11581296052842,3,0.030491528651154454,22.444602027175677,43.534655529090934,0.0996
+IAFE-socle,C2 — sensibilité (moy. 5 000 tirages),Min-Max ; Dirichlet(1),aléatoires,2019,44.495594489273024,1,0.08902716107625253,13.969572087201684,75.46895309129557,0.4974
+IAFE-étendu,A — poids égaux,Min-Max,Dyna.25 % | Capa.25 % | Fina.25 % | Inse.25 %,2015,48.63601707312098,2,0.0,,,
+IAFE-étendu,A — poids égaux,Min-Max,Dyna.25 % | Capa.25 % | Fina.25 % | Inse.25 %,2017,47.370333755423175,3,0.0,,,
+IAFE-étendu,A — poids égaux,Min-Max,Dyna.25 % | Capa.25 % | Fina.25 % | Inse.25 %,2019,58.30492549614759,1,0.0,,,
+IAFE-étendu,B — poids experts,Min-Max,Dyna.25 % | Capa.15 % | Fina.25 % | Inse.35 %,2015,53.14446870849656,1,4.508451635375579,,,
+IAFE-étendu,B — poids experts,Min-Max,Dyna.25 % | Capa.15 % | Fina.25 % | Inse.35 %,2017,43.38625249740575,3,-3.984081258017426,,,
+IAFE-étendu,B — poids experts,Min-Max,Dyna.25 % | Capa.15 % | Fina.25 % | Inse.35 %,2019,52.505007329208134,2,-5.799918166939456,,,
+IAFE-étendu,C1 — poids égaux,Z-score logistique,Dyna.25 % | Capa.25 % | Fina.25 % | Inse.25 %,2015,50.52668106288485,2,1.8906639897638655,,,
+IAFE-étendu,C1 — poids égaux,Z-score logistique,Dyna.25 % | Capa.25 % | Fina.25 % | Inse.25 %,2017,47.43392146711418,3,0.06358771169100663,,,
+IAFE-étendu,C1 — poids égaux,Z-score logistique,Dyna.25 % | Capa.25 % | Fina.25 % | Inse.25 %,2019,54.60824552616019,1,-3.6966799699874002,,,
+IAFE-étendu,C2 — sensibilité (moy. 5 000 tirages),Min-Max ; Dirichlet(1),aléatoires,2015,48.48292308371784,2,-0.15309398940313912,30.838766305091212,74.20560780901629,0.3056
+IAFE-étendu,C2 — sensibilité (moy. 5 000 tirages),Min-Max ; Dirichlet(1),aléatoires,2017,47.47783430268023,3,0.10750054725705382,37.251176857595176,60.71799969971624,0.1038
+IAFE-étendu,C2 — sensibilité (moy. 5 000 tirages),Min-Max ; Dirichlet(1),aléatoires,2019,58.522172029144734,1,0.21724653299714447,26.7921024036232,86.0236201940444,0.5906

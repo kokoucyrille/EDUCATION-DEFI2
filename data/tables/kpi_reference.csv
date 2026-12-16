@@ -1,0 +1,15 @@
+﻿KPI,Définition,Formule,Source,Niveau,Période,Unité,Sens,Limite
+Établissements techniques,Nombre d'établissements de formation technique géolocalisés,COUNT(établissements dédoublonnés),DEFT-TG,Établissement / territoire,Instantané non daté,nombre,↑ (couverture),Pas d'effectifs ni de population
+Part du Grand Lomé,Part des établissements techniques dans Golfe + Agoè-Nyivé,n_Golfe+n_Agoè-Nyivé / n_total × 100,DEFT-TG,Préfecture,Instantané non daté,%,↓ (concentration),Regroupement analytique
+Établissements d'ES,Établissements d'ES ayant fonctionné (Σ type × statut),"Σ Université + Établissement, public + privé",DREESTSL-TG,Ville,2018,nombre,↑,Totaux publiés non réconciliables ; 1 année
+Effectifs de l'ES,Étudiants inscrits,valeur publiée,DICES-TG,National,"2014–2017, 2019",étudiants,↑,2018 absent
+Taux brut d'inscription,Inscrits ES / population du groupe d'âge,valeur publiée (Banque mondiale),Banque mondiale SE.TER.ENRR,National,2010–2020,%,↑,Définition du groupe d'âge de la source
+Part des femmes,Femmes / étudiants,séries A et B fusionnées,DICES-TG,National,2014–2019,%,= (parité 50 %),Fusion de deux séries (hypothèse)
+Part STEM,Étudiants en filières scientifiques et techn. / étudiants,valeur publiée,DICES-TG,National,2015–2019,%,↑,Rupture 2018 possible
+Ratio étudiants/enseignants,"Étudiants par enseignant, universités publiques",valeur publiée,DICES-TG,National (public),"2016, 2017, 2019",ratio,↓,3 points ; qualité non mesurée
+Budget ES voté / exécuté,Crédits votés et exécutés de l'ES,valeur publiée,DBESBNVE-TG,National,2013–2018,M FCFA (hyp. validée),↑,"Nominal, non déflaté"
+Taux d'exécution,Exécuté rapporté au voté,exécuté / voté × 100,DBESBNVE-TG,National,2013–2018,%,↑ (≤ 100),"Mesure l'absorption, non la qualité de la dépense"
+Dépense par étudiant,Dépense publique par étudiant du supérieur,valeur publiée,Banque mondiale ; DICES-TG,National,2007–2017 (% PIB/hab.) ; 3 points FCFA,% PIB/hab. ; FCFA,↑,Deux unités ; s'arrête en 2017
+Chômage des diplômés,Chômage des actifs diplômés du supérieur,valeur publiée,Banque mondiale SL.UEM.ADVN.ZS,National,7 observations 2006–2022,%,↓,National ; série lacunaire et volatile
+IAFE-socle,Indice composite d'adéquation (3 dimensions),moyenne pondérée des scores Min-Max (0–100),Calcul des auteurs,National,"2015, 2017, 2019",0–100,↑,Relatif à l'historique ; 3 années ; pas une mesure directe de l'insertion
+Score territorial de capacité,Capacité de formation installée par territoire,moyenne des composantes Min-Max,"DEFT-TG, DREESTSL-TG",Région / préfecture,Instantané,0–100,↑,Pas d'effectifs ; pas un indice d'insertion

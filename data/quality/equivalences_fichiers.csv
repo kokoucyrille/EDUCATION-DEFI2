@@ -1,0 +1,11 @@
+﻿contrôle,fichiers,résultat,détail
+Copies binaires identiques (MD5),ObservationData_ffvmuld/ObservationData_vyboxhf.csv = ObservationData_yasbwgb/ObservationData_ofpwxbd.csv = observationdata-acikief.csv,IDENTIQUES,"3 fichiers, même empreinte 5d072380d5"
+XLSX large vs CSV long — indicateurs ES,ObservationData_abutrm.xlsx ~ uelgjof.csv,DIFFÉRENTS,72 observations non nulles (xlsx) vs 51 (csv)
+XLSX large vs CSV long — budgets,ObservationData_gtfmavc.xlsx ~ acikief.csv,DIFFÉRENTS,48 observations non nulles (xlsx) vs 44 (csv)
+Formations techniques : export 2025 vs export 2026,…06-01-2025….csv ~ …09-12-2026 20_23_22.csv,CONTENU IDENTIQUE,mêmes colonnes : True ; colonnes différentes : ['FID'] (FID = identifiant technique d'export)
+Formations techniques : GeoJSON vs CSV,GeoJSON,DIFFÉRENT,256 entités ; coordonnées identiques (précision 1e-5°) : False ; noms identiques : True ; CRS : EPSG:4326
+Formations techniques : KML vs CSV,KML,ÉQUIVALENT,256 entités ; coordonnées identiques (précision 1e-5°) : True ; noms identiques : True ; CRS : EPSG:4326
+Formations techniques : Shapefile vs CSV,Shapefile,ÉQUIVALENT,256 entités ; coordonnées identiques (précision 1e-5°) : True ; noms identiques : True ; CRS : EPSG:4326
+Formations techniques : XLSX vs CSV,XLSX,DIFFÉRENT,256 entités ; coordonnées identiques (précision 1e-5°) : False ; noms identiques : True ; CRS : None
+Banque mondiale — chômage des diplômés : CSV vs XML,CSV ~ XML,COMPLÉMENTAIRES,écart max sur valeurs communes = 0.0010 ; années seulement dans XML : [2010] ; seulement dans CSV : [] ; XML tronqué à la page 1/2 (années 1976–2025)
+Banque mondiale — dépense publique par étudiant : CSV vs XML,CSV ~ XML,ÉQUIVALENTS (écart d'arrondi),écart max sur valeurs communes = 0.0000 ; années seulement dans XML : [] ; seulement dans CSV : [] ; XML tronqué à la page 1/2 (années 1976–2025)

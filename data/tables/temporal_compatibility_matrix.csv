@@ -1,0 +1,15 @@
+﻿Croisement,Variable X,Années X,Variable Y,Années Y,Intersection,N,Statut
+C1a,effectifs,"2014–2017, 2019",chom,"2006, 2010–2011, 2015, 2017, 2019, 2022","2015, 2017, 2019",3,INDICATIF (N=3–4)
+C1b,ger,"2006–2007, 2010–2020",chom,"2006, 2010–2011, 2015, 2017, 2019, 2022","2006, 2010–2011, 2015, 2017, 2019",6,LIMITÉ (N=5–7)
+C2a,bud_sup_exec,2013–2018,effectifs,"2014–2017, 2019",2014–2017,4,INDICATIF (N=3–4)
+C2b,bud_sup_exec,2013–2018,etud_100k,2014–2019,2014–2018,5,LIMITÉ (N=5–7)
+C3a,bud_sup_exec,2013–2018,dep_pibhab,"2007, 2010–2017",2013–2017,5,LIMITÉ (N=5–7)
+C3b,bud_sup_exec,2013–2018,dep_etud_fcfa,"2015–2016, 2019",2015–2016,2,NON ANALYSABLE (N<3)
+C4a,femmes_pct,2014–2019,stem_pct,2015–2019,2015–2019,5,LIMITÉ (N=5–7)
+C4b,femmes_pct,2014–2019,filles_stem_pct,2018–2019,2018–2019,2,NON ANALYSABLE (N<3)
+C7,dep_pibhab,"2007, 2010–2017",ger_croissance_pct,"2007, 2011–2020","2007, 2011–2017",8,ACCEPTABLE (N≥8)
+C8a,bud_sup_exec,2013–2018,chom,"2006, 2010–2011, 2015, 2017, 2019, 2022","2015, 2017",2,NON ANALYSABLE (N<3)
+C8b,bud_sup_pib_pct,2015–2019,chom,"2006, 2010–2011, 2015, 2017, 2019, 2022","2015, 2017, 2019",3,INDICATIF (N=3–4)
+C8c,dep_pibhab,"2007, 2010–2017",chom,"2006, 2010–2011, 2015, 2017, 2019, 2022","2010–2011, 2015, 2017",4,INDICATIF (N=3–4)
+C5,établissements (territoire),instantané non daté (FT) / 2018 (REP),effectifs par territoire,—,—,0,NON RÉALISABLE (effectifs territoriaux absents)
+C6,établissements techniques par région,instantané non daté,établissements ES par région,2018,transversal (5 régions),5,TRANSVERSAL — décalage temporel non quantifiable

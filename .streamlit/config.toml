@@ -1,0 +1,19 @@
+[theme]
+primaryColor = "#0B6E99"
+backgroundColor = "#F2F6F9"
+secondaryBackgroundColor = "#F7FAFC"
+textColor = "#16232E"
+font = "sans serif"
+baseFontSize = 14
+
+[server]
+headless = true
+enableXsrfProtection = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false

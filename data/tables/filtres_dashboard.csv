@@ -1,0 +1,11 @@
+﻿Dimension filtrable,Disponible,Data marts,Remarque
+Année,Oui,"dm_inscriptions, dm_financement, dm_insertion, dm_iafe, dm_enseignement_superieur",Séries annuelles (2006–2022 selon l'indicateur)
+Région,Oui,"dm_formation_territoriale, dm_formation_etablissements, dm_etablissements_es",5 régions
+Préfecture,Oui,"dm_formation_territoriale, dm_formation_etablissements",32 préfectures présentes
+Commune,Oui,"dm_formation_territoriale, dm_formation_etablissements",52 communes présentes
+Type (technique : catégorie / ES : université-établissement),Oui,"dm_formation_etablissements, dm_etablissements_es",
+Statut (activité / public-privé),Oui,"dm_formation_etablissements, dm_etablissements_es",
+Indicateur,Oui,"dm_enseignement_superieur, dm_financement",
+Établissement (ES),NON,—,Non disponible dans les données fournies
+Chômage par région / filière,NON,—,Non disponible dans les données fournies
+Filière / domaine de formation,NON,—,Non disponible (champ documenté mais absent)

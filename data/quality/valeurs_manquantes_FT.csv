@@ -1,0 +1,18 @@
+﻿dataset,variable,n,vide,NSP,NA_non_applicable,manquants_total,pct_manquants,nature,traitement
+FT,region_nom_bdd,254,0,0,0,0,0.0,Aucun,-
+FT,prefecture_nom_bdd,254,0,0,0,0,0.0,Aucun,-
+FT,commune_nom_bdd,254,0,0,0,0,0.0,Aucun,-
+FT,canton_nom_bdd,254,0,0,0,0,0.0,Aucun,-
+FT,nom_localite,254,0,0,12,12,4.7,Principalement N/A (non applicable),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,etab_nom,254,0,0,0,0,0.0,Aucun,-
+FT,etab_adresse,254,0,8,1,9,3.5,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,etab_jour,254,0,9,0,9,3.5,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,etab_creation_date,254,0,31,0,31,12.2,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,terrain,254,1,32,2,35,13.8,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,activite_statut,254,1,15,1,17,6.7,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,etablissement_categorie,254,1,19,2,22,8.7,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,toilette_type,254,1,62,12,75,29.5,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,terrain_sport,254,1,10,1,12,4.7,Principalement NSP (information non connue du répondant),Conservé tel quel ; recodé en catégorie explicite (NSP / N/A / vide) ; exclu des dénominateurs de parts « parmi les renseignés »
+FT,geometry,254,0,0,0,0,0.0,Aucun,-
+FT,lon,254,0,0,0,0,0.0,Aucun,-
+FT,lat,254,0,0,0,0,0.0,Aucun,-

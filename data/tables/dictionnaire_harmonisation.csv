@@ -1,0 +1,100 @@
+﻿Variable,Original,Harmonisé,Règle
+activite_statut,,Non renseigné (vide),"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,{Construit et Utilise},Construit et utilisé,"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,Nsp,Non renseigné (NSP),"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,"{Construit et Utilise,En construction}",Construit et utilisé (+ extension/inachevé),"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,{autre},Autre,"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,{Ferme},Fermé,"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,{Inacheve},En construction / inachevé,"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,{En construction},En construction / inachevé,"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,"{Inacheve,En construction}",En construction / inachevé,"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,"{En construction,Construit et Utilise}",Construit et utilisé (+ extension/inachevé),"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,"{Construit et Utilise,Inacheve,En construction}",Construit et utilisé (+ extension/inachevé),"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,"{""En construction""}",En construction / inachevé,"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+activite_statut,N/a,Non renseigné (N/A),"set PostgreSQL {a,b} éclaté ; combinaisons regroupées"
+etablissement_categorie,,Non renseigné (vide),casse/orthographe unifiées ('profesionnelle' corrigé)
+etablissement_categorie,Formation Professionnelle autre,Formation professionnelle (autre),casse/orthographe unifiées ('profesionnelle' corrigé)
+etablissement_categorie,Nsp,Non renseigné (NSP),casse/orthographe unifiées ('profesionnelle' corrigé)
+etablissement_categorie,Formation profesionnelle autre,Formation professionnelle (autre),casse/orthographe unifiées ('profesionnelle' corrigé)
+etablissement_categorie,Licence,Licence,casse/orthographe unifiées ('profesionnelle' corrigé)
+etablissement_categorie,CAP,CAP,casse/orthographe unifiées ('profesionnelle' corrigé)
+etablissement_categorie,N/a,Non renseigné (N/A),casse/orthographe unifiées ('profesionnelle' corrigé)
+etablissement_categorie,BTS,BTS,casse/orthographe unifiées ('profesionnelle' corrigé)
+terrain,,Non renseigné (vide),casse unifiée ; 'Etat' = 'etat'
+terrain,Prive - individuel,Privé – individuel,casse unifiée ; 'Etat' = 'etat'
+terrain,Nsp,Non renseigné (NSP),casse unifiée ; 'Etat' = 'etat'
+terrain,Domaine public de l'etat ou des collectivites territoriales,Domaine public (État/collectivités),casse unifiée ; 'Etat' = 'etat'
+terrain,Domaine prive de l'Etat ou des collectivites territoriales,Domaine privé (État/collectivités),casse unifiée ; 'Etat' = 'etat'
+terrain,Domaine prive de l'etat ou des collectivites territoriales,Domaine privé (État/collectivités),casse unifiée ; 'Etat' = 'etat'
+terrain,Prive - entreprise,Privé – entreprise,casse unifiée ; 'Etat' = 'etat'
+terrain,Ne sait pas,Non renseigné (NSP),casse unifiée ; 'Etat' = 'etat'
+terrain,Domaine public de l'Etat ou des collectivites territoriales,Domaine public (État/collectivités),casse unifiée ; 'Etat' = 'etat'
+terrain,autre,Autre,casse unifiée ; 'Etat' = 'etat'
+terrain,Foncier National - terre de l'etat Non allouee,Foncier national non alloué,casse unifiée ; 'Etat' = 'etat'
+terrain,Prive - Collectivite coutumiere,Privé – collectivité coutumière,casse unifiée ; 'Etat' = 'etat'
+terrain,N/a,Non renseigné (N/A),casse unifiée ; 'Etat' = 'etat'
+toilette_type,,Non renseigné (vide),au moins un WC/latrine à eau = « Moderne »
+toilette_type,Nsp,Non renseigné (NSP),au moins un WC/latrine à eau = « Moderne »
+toilette_type,N/a,Non renseigné (N/A),au moins un WC/latrine à eau = « Moderne »
+toilette_type,{WCs},Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{WCs,Latrines a eau,Douches}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,{Douches},Rudimentaire / partiel,au moins un WC/latrine à eau = « Moderne »
+toilette_type,{Latrines seches},Rudimentaire / partiel,au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{WCs,Latrines a eau}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{WCs,Douches}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Douches,WCs}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{WCs,Pissotieres}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,{Latrines a eau},Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Pissotieres,Latrines seches}",Rudimentaire / partiel,au moins un WC/latrine à eau = « Moderne »
+toilette_type,{autre},Autre,au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Latrines a eau,Douches}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Latrines seches,WCs}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Latrines seches,Pissotieres}",Rudimentaire / partiel,au moins un WC/latrine à eau = « Moderne »
+toilette_type,{Pissotieres},Rudimentaire / partiel,au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Latrines a eau,Pissotieres}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{WCs,autre}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Latrines seches,Douches}",Rudimentaire / partiel,au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Latrines a eau,WCs}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{Douches,Latrines seches}",Rudimentaire / partiel,au moins un WC/latrine à eau = « Moderne »
+toilette_type,"{WCs,Latrines seches}",Moderne (WC / latrines à eau),au moins un WC/latrine à eau = « Moderne »
+terrain_sport,,Non renseigné (vide),"Oui/Non ; NSP, N/A, vide distingués"
+terrain_sport,Non,Non,"Oui/Non ; NSP, N/A, vide distingués"
+terrain_sport,Nsp,Non renseigné (NSP),"Oui/Non ; NSP, N/A, vide distingués"
+terrain_sport,Oui,Oui,"Oui/Non ; NSP, N/A, vide distingués"
+terrain_sport,N/a,Non renseigné (N/A),"Oui/Non ; NSP, N/A, vide distingués"
+indicateur ES,depenses annuelles par etudiants,dep_etud_fcfa — Dépense annuelle par étudiant [FCFA],code stable + unité explicite
+indicateur ES,part du budget alloue a l'enseignement,part_budget_ens_pct — Part du budget alloué à l'enseignement (base non précisée) [%],code stable + unité explicite
+indicateur ES,evolution des effectifs,effectifs — Effectifs d'étudiants inscrits [étudiants],code stable + unité explicite
+indicateur ES,proportion de femmes,femmes_pct_a — Proportion de femmes (série A) [%],code stable + unité explicite
+indicateur ES,proportion du budget,"bud_sup_pib_pct — Budget de l'ES (% du PIB, cf. vérification §17) [% du PIB]",code stable + unité explicite
+indicateur ES,nombre d'etudiant pour 100000,etud_100k — Étudiants pour 100 000 habitants [pour 100 000 hab.],code stable + unité explicite
+indicateur ES,nombre d'etudiant des universites publiques,etud_pub_100k — Étudiants des universités publiques pour 100 000 hab. [pour 100 000 hab.],code stable + unité explicite
+indicateur ES,ratio etudiant/ enseignants,ratio_etud_ens — Ratio étudiants/enseignants (universités publiques) [étudiants par enseignant],code stable + unité explicite
+indicateur ES,taux d'inscription immediat,tx_insc_bac — Taux d'inscription immédiat des nouveaux bacheliers (UPT) [% (supposé)],code stable + unité explicite
+indicateur ES,rapport de feminite,femmes_pct_b — Rapport de féminité des étudiants (série B) [%],code stable + unité explicite
+indicateur ES,%d'etudiants dans les filieres scientifiques,stem_pct — Étudiants en filières scientifiques et technologiques [%],code stable + unité explicite
+indicateur ES,%de filles dans les filieres scientifiques,filles_stem_pct — Filles dans les filières scientifiques et technologiques [%],code stable + unité explicite
+libellé budget,budget de l'enseignement superieur vote,bud_sup_vote,code stable (votés/exécutés/PIB/subvention)
+libellé budget,budget de l'enseignement superieur execute,bud_sup_exec,code stable (votés/exécutés/PIB/subvention)
+libellé budget,subvention,subv_prive,code stable (votés/exécutés/PIB/subvention)
+libellé budget,budget du secteur de l'education vote,bud_edu_vote,code stable (votés/exécutés/PIB/subvention)
+libellé budget,budget du secteur de l'education execute,bud_edu_exec,code stable (votés/exécutés/PIB/subvention)
+libellé budget,budget national vote,bud_nat_vote,code stable (votés/exécutés/PIB/subvention)
+libellé budget,budget national execute,bud_nat_exec,code stable (votés/exécutés/PIB/subvention)
+libellé budget,produit interieur brut,pib,code stable (votés/exécutés/PIB/subvention)
+ville ES,LOMÉ,Lomé → préfecture Golfe → région Maritime,"correspondance externe (géographie administrative), absente des données"
+ville ES,TSÉVIÉ,Tsévié → préfecture Zio → région Maritime,"correspondance externe (géographie administrative), absente des données"
+ville ES,AFANGNAN,Afangnan → préfecture Lacs → région Maritime,"correspondance externe (géographie administrative), absente des données"
+ville ES,KPALIMÉ,Kpalimé → préfecture Kloto → région Plateaux,"correspondance externe (géographie administrative), absente des données"
+ville ES,ATAKPAMÉ,Atakpamé → préfecture Ogou → région Plateaux,"correspondance externe (géographie administrative), absente des données"
+ville ES,SOKODÉ,Sokodé → préfecture Tchaoudjo → région Centrale,"correspondance externe (géographie administrative), absente des données"
+ville ES,KARA,Kara → préfecture Kozah → région Kara,"correspondance externe (géographie administrative), absente des données"
+ville ES,DAPAONG,Dapaong → préfecture Tône → région Savanes,"correspondance externe (géographie administrative), absente des données"
+autres,Etablissement,Établissement (hors université),accent et précision du périmètre
+autres,Prive,Privé,accent
+autres,Université,Université,inchangé
+autres,TOTAL,(exclu),ligne nationale incohérente
+autres,Unit=« Nombre » (budget),millions de FCFA,HYPOTHÈSE validée par recoupements §17–18
+autres,Unit=NaN (ratio ; taux d'inscription),ratio ; % (supposé),déduite du libellé
+années,'Nsp' / '2019' (texte),NaN / entier,conversion numérique ; Nsp -> manquant typé
+Nsp / N/a / Neant / vide,4 écritures,NSP · N/A · vide (3 types distincts),jamais converti en zéro

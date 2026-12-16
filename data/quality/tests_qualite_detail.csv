@@ -1,0 +1,85 @@
+﻿dataset,test,libellé,statut,détail
+FT,TEST_01,Structure,PASS,"256 lignes, 16 colonnes ; colonnes clés absentes : aucune"
+FT,TEST_02,Types,PASS,toutes les colonnes sont textuelles (WKT pour la géométrie) ; les années de création sont à convertir
+FT,TEST_03,Valeurs manquantes,PASS,clés : max 0.0 % ; pire variable : toilette_type (29.3 % NSP/N/A/vide)
+FT,TEST_04,Doublons,WARN,"exacts : 0 ; sur (nom, préfecture) : 2 ; quasi-doublons spatiaux : voir §08"
+FT,TEST_05,Années,PASS,225 années de création valides (1922–2021) ; 31 non renseignées ; hors plage : 0
+FT,TEST_06,Valeurs négatives,NA,aucune variable numérique de mesure
+FT,TEST_07,Pourcentages,NA,aucun pourcentage
+FT,TEST_08,Ratios,NA,aucun ratio
+FT,TEST_09,Coordonnées,PASS,"256 points, 0 hors emprise du Togo, 0 géométrie vide"
+FT,TEST_10,Cohérence hiérarchie territoriale,PASS,1 région par préfecture : True ; 1 préfecture par commune : True
+FT,TEST_11,Unités,NA,pas d'unité de mesure
+FT,TEST_12,Cohérence temporelle,WARN,instantané non daté (aucune date de collecte dans les 16 colonnes fournies)
+ES_IND,TEST_01,Structure,PASS,"51 observations, 12 séries"
+ES_IND,TEST_02,Types,PASS,années numériques : True ; valeurs numériques : float64
+ES_IND,TEST_03,Valeurs manquantes,PASS,0 valeurs manquantes sur 51 (0.0 %) (séries lacunaires par construction)
+ES_IND,TEST_04,Doublons,PASS,"doublons (série, année) : 0"
+ES_IND,TEST_05,Années,PASS,2014–2019
+ES_IND,TEST_06,Valeurs négatives,PASS,0 valeur(s) négative(s)
+ES_IND,TEST_07,Pourcentages,PASS,28 observations de type % ; hors [0 ; 100] : 0
+ES_IND,TEST_08,Ratios,WARN,"ratio étudiants/enseignants : 91–128 (valeurs > 60 : élevées, plausibles pour des universités publiques, à valider)"
+ES_IND,TEST_09,Coordonnées,NA,données non géographiques
+ES_IND,TEST_10,Cohérence des totaux,PASS,dépense/étudiant publiée ≈ budget exécuté ÷ étudiants du public (écart < 2 % en 2015 et 2016 — voir §18)
+ES_IND,TEST_11,Cohérence des unités,WARN,unités multiples par série : 0 ; observations sans unité : 6 — unités absentes pour le ratio et le taux d'inscription immédiat
+ES_IND,TEST_12,Cohérence temporelle,WARN,séries avec trous temporels (ruptures de continuité) : 4 ; années futures : 0
+BUD,TEST_01,Structure,PASS,"44 observations, 8 séries"
+BUD,TEST_02,Types,PASS,années numériques : True ; valeurs numériques : float64
+BUD,TEST_03,Valeurs manquantes,PASS,0 valeurs manquantes sur 44 (0.0 %) (PIB seulement en 2013 et 2016)
+BUD,TEST_04,Doublons,PASS,"doublons (série, année) : 0"
+BUD,TEST_05,Années,PASS,2013–2018
+BUD,TEST_06,Valeurs négatives,PASS,0 valeur(s) négative(s)
+BUD,TEST_07,Pourcentages,NA,0 observations de type % ; hors [0 ; 100] : 0
+BUD,TEST_08,Ratios,NA,aucun ratio
+BUD,TEST_09,Coordonnées,NA,données non géographiques
+BUD,TEST_10,Cohérence des totaux,PASS,hiérarchie ES ≤ éducation ≤ budget national respectée chaque année : True
+BUD,TEST_11,Cohérence des unités,PASS,"unités multiples par série : 0 ; observations sans unité : 0 — unité « Nombre » non précisée (déduite : millions FCFA, §17)"
+BUD,TEST_12,Cohérence temporelle,WARN,séries avec trous temporels (ruptures de continuité) : 1 ; années futures : 0
+REP,TEST_01,Structure,PASS,"54 observations, 54 séries"
+REP,TEST_02,Types,PASS,années numériques : True ; valeurs numériques : int64
+REP,TEST_03,Valeurs manquantes,PASS,0 valeurs manquantes sur 54 (0.0 %)
+REP,TEST_04,Doublons,PASS,"doublons (série, année) : 0"
+REP,TEST_05,Années,PASS,2018–2018
+REP,TEST_06,Valeurs négatives,PASS,0 valeur(s) négative(s)
+REP,TEST_07,Pourcentages,NA,0 observations de type % ; hors [0 ; 100] : 0
+REP,TEST_08,Ratios,NA,aucun ratio
+REP,TEST_09,Coordonnées,NA,données non géographiques
+REP,TEST_10,Cohérence des totaux,FAIL,4/8 villes dont les lignes « Total » ne reconcilient pas la somme Université + Établissement ; la ligne TOTAL nationale est incohérente avec la somme des villes (Établissement privé : 14 vs 65)
+REP,TEST_11,Cohérence des unités,PASS,unités multiples par série : 0 ; observations sans unité : 0
+REP,TEST_12,Cohérence temporelle,PASS,séries avec trous temporels (ruptures de continuité) : 0 ; années futures : 0
+CHOM_CSV,TEST_01,Structure,PASS,"64 observations, 1 séries"
+CHOM_CSV,TEST_02,Types,PASS,années numériques : True ; valeurs numériques : float64
+CHOM_CSV,TEST_03,Valeurs manquantes,FAIL,58 valeurs manquantes sur 64 (90.6 %) (série très lacunaire : 6 observations)
+CHOM_CSV,TEST_04,Doublons,PASS,"doublons (série, année) : 0"
+CHOM_CSV,TEST_05,Années,PASS,1960–2023
+CHOM_CSV,TEST_06,Valeurs négatives,PASS,0 valeur(s) négative(s)
+CHOM_CSV,TEST_07,Pourcentages,PASS,6 observations de type % ; hors [0 ; 100] : 0
+CHOM_CSV,TEST_08,Ratios,NA,aucun ratio
+CHOM_CSV,TEST_09,Coordonnées,NA,données non géographiques
+CHOM_CSV,TEST_10,Cohérence des totaux,NA,pas de total à contrôler
+CHOM_CSV,TEST_11,Cohérence des unités,WARN,"unités multiples par série : 0 ; observations sans unité : 64 — unité absente du fichier (% de la population active diplômée, d'après le libellé)"
+CHOM_CSV,TEST_12,Cohérence temporelle,WARN,séries avec trous temporels (ruptures de continuité) : 5 ; années futures : 0
+DEP_CSV,TEST_01,Structure,PASS,"64 observations, 1 séries"
+DEP_CSV,TEST_02,Types,PASS,années numériques : True ; valeurs numériques : float64
+DEP_CSV,TEST_03,Valeurs manquantes,FAIL,54 valeurs manquantes sur 64 (84.4 %)
+DEP_CSV,TEST_04,Doublons,PASS,"doublons (série, année) : 0"
+DEP_CSV,TEST_05,Années,PASS,1960–2023
+DEP_CSV,TEST_06,Valeurs négatives,PASS,0 valeur(s) négative(s)
+DEP_CSV,TEST_07,Pourcentages,WARN,10 observations de type % ; hors [0 ; 100] : 3
+DEP_CSV,TEST_08,Ratios,NA,aucun ratio
+DEP_CSV,TEST_09,Coordonnées,NA,données non géographiques
+DEP_CSV,TEST_10,Cohérence des totaux,NA,pas de total à contrôler
+DEP_CSV,TEST_11,Cohérence des unités,WARN,unités multiples par série : 0 ; observations sans unité : 64 — unité absente (« % du PIB par habitant » d'après le libellé)
+DEP_CSV,TEST_12,Cohérence temporelle,WARN,séries avec trous temporels (ruptures de continuité) : 2 ; années futures : 0
+ENR_XML,TEST_01,Structure,PASS,"50 observations, 1 séries"
+ENR_XML,TEST_02,Types,PASS,années numériques : True ; valeurs numériques : float64
+ENR_XML,TEST_03,Valeurs manquantes,WARN,17 valeurs manquantes sur 50 (34.0 %)
+ENR_XML,TEST_04,Doublons,PASS,"doublons (série, année) : 0"
+ENR_XML,TEST_05,Années,PASS,1976–2025
+ENR_XML,TEST_06,Valeurs négatives,PASS,0 valeur(s) négative(s)
+ENR_XML,TEST_07,Pourcentages,PASS,33 observations de type % ; hors [0 ; 100] : 0
+ENR_XML,TEST_08,Ratios,NA,aucun ratio
+ENR_XML,TEST_09,Coordonnées,NA,données non géographiques
+ENR_XML,TEST_10,Cohérence des totaux,NA,pas de total à contrôler
+ENR_XML,TEST_11,Cohérence des unités,WARN,unités multiples par série : 0 ; observations sans unité : 50 — unité absente (« % brut » d'après le libellé)
+ENR_XML,TEST_12,Cohérence temporelle,WARN,séries avec trous temporels (ruptures de continuité) : 4 ; années futures : 0

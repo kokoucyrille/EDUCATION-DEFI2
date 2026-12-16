@@ -1,0 +1,13 @@
+﻿kpi,valeur,unite,annee_reference,niveau_preuve,theme,couleur,note
+Établissements techniques,254.0,nombre,instantané,OBSERVATION,formation,#006B3F,après exclusion de 2 quasi-doublons
+Établissements d'ES,73.0,nombre,2018,PROXY,es,#17324D,Σ type × statut ; totaux publiés non réconciliables
+Effectifs de l'ES,99820.0,étudiants,2019,OBSERVATION,es,#17324D,
+Part des femmes,51.5,%,2019,OBSERVATION,es,#17324D,
+Part STEM,23.62,%,2019,OBSERVATION,es,#17324D,
+Ratio étudiants/enseignants,91.0,ratio,2019,OBSERVATION,es,#17324D,universités publiques
+Budget ES voté,38134.6,M FCFA (hyp.),2018,OBSERVATION,financement,#E5B700,
+Taux d'exécution ES,84.36406832640175,%,2018,CALCUL,financement,#E5B700,
+Dépense par étudiant (% PIB/hab.),77.17135,% PIB/hab.,2017,OBSERVATION,financement,#E5B700,dernière valeur disponible
+Dépense par étudiant (FCFA),354110.0,FCFA,2019,OBSERVATION,financement,#E5B700,
+Chômage des diplômés (dernière obs.),7.068,%,2022,OBSERVATION,insertion,#C62828,national uniquement
+IAFE-socle (dernière année comparable),44.40656732819677,0–100,2019,CALCUL,neutre,#6B7280,indice de diagnostic relatif
